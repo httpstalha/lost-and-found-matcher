@@ -1,0 +1,8 @@
+id,kind,title,description,category,colour,brand,location,reported_on,contact_name,contact_phone,status
+L001,lost,Black leather wallet,"Mera kala batwa gum ho gaya, andar CNIC aur bank card hai",wallet,black,,cafeteria,2026-01-12,Ahmed Raza,03001234567,open
+L002,lost,Samsung mobile phone,"Blue Samsung phone with cracked screen protector, hostel ke paas gira",mobile_phone,blue,samsung,hostel,2026-01-13,Fatima Noor,03219876543,open
+L003,lost,Bunch of keys with red keychain,"Ghar ki chabiyan, lal keychain ke saath",keys,red,,parking,2026-01-10,Bilal Hussain,03335551234,open
+L004,lost,Grey laptop bag,"Gray backpack with laptop, charger and notes inside",bag,gray,dell,library,2026-01-14,Ayesha Khan,03450001122,open
+L005,lost,Black umbrella,Kali chhatri lecture hall mein reh gayi,umbrella,black,,lecture_hall,2026-01-11,Usman Ali,03009998877,open
+L006,lost,White wireless earbuds,"Safed earbuds case, charging case par sticker laga hai",headphones,white,xiaomi,waiting_area,2026-01-13,Hira Shahid,03124445566,open
+L007,lost,Brown leather watch,"Bhoori strap wali ghari, canteen mein bhool gaya",watch,brown,fossil,canteen,2026-01-09,Hamza Tariq,03007776655,open

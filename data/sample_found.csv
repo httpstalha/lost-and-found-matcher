@@ -1,0 +1,9 @@
+id,kind,title,description,category,colour,brand,location,reported_on,contact_name,contact_phone,status
+F001,found,Black wallet found,"Kala batwa cafeteria ki table par mila, andar card hain",wallet,kala,,cafeteria,2026-01-12,Desk Staff,03001110000,open
+F002,found,Blue Samsung phone,"Neela Samsung mobile hostel gate ke paas mila, screen protector cracked",mobile_phone,neela,samsung,hostel,2026-01-13,Guard Room,03002220000,open
+F003,found,Keys with red keychain,"Chabiyan parking mein mili, lal keychain laga hai",keys,lal,,parking,2026-01-11,Desk Staff,03001110000,open
+F004,found,Grey Dell backpack,"Gray bag library mein mila, andar laptop aur charger hai",bag,grey,dell,library,2026-01-14,Librarian,03003330000,open
+F005,found,Black umbrella,Kali chhatri lecture hall ki last bench par mili,umbrella,kala,,lecture_hall,2026-01-11,Desk Staff,03001110000,open
+F006,found,White earbuds case,"Safed earbuds charging case waiting area mein mila, sticker laga hai",headphones,safed,xiaomi,waiting_area,2026-01-14,Terminal Staff,03004440000,open
+F007,found,Pink water bottle,Gulabi bottle cafeteria mein mili,other,pink,,cafeteria,2026-01-14,Desk Staff,03001110000,open
+F008,found,Black notebook,"Kali notebook library table par mili, physics notes",books,black,,library,2026-01-13,Librarian,03003330000,open
